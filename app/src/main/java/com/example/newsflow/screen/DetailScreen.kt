@@ -56,7 +56,7 @@ fun DetailScreen(
                 )
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = article.summery,
+                    text = article.summery.orEmpty(),
                     style = MaterialTheme.typography.bodyMedium
                 )
             }

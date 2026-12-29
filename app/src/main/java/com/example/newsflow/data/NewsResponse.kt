@@ -8,10 +8,9 @@ data class NewsResponse(
 data class NetworkArticle(
     val id: Int,
     val title: String,
-    val summery: String,
-    @SerializedName("img_url") val imgUrl: String,
+    @SerializedName("summary") val summery: String? = null,
+    @SerializedName("image_url") val imageUrl: String? = null,
     val url: String,
     @SerializedName("news_site") val newsSite: String,
     @SerializedName("published_at") val publishedAt: String
-
 )

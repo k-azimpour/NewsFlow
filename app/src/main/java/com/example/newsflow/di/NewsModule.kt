@@ -32,7 +32,8 @@ object NewsModule {
             context,
             NewsDatabase::class.java,
             "news_db"
-        ).build()
+        ).fallbackToDestructiveMigration(dropAllTables = true)
+            .build()
     }
     @Provides
     fun provideBookmarkDao(db: NewsDatabase): BookmarkDao{
