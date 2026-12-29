@@ -12,7 +12,7 @@ interface BookmarkDao {
     @Delete
     suspend fun delete(bookmark: BookmarkEntity)
     @Query("SELECT * FROM bookmarks ORDER BY id DESC")
-    suspend fun getAllBookmarks(): Flow<List<BookmarkEntity>>
+     fun getAllBookmarks(): Flow<List<BookmarkEntity>>
     @Query("SELECT EXISTS(SELECT 1 FROM bookmarks WHERE id = :id)")
     suspend fun isBookmarked(id: Int): Boolean
 }

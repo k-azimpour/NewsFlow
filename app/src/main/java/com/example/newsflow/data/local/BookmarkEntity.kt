@@ -6,6 +6,7 @@ data class BookmarkEntity (
     @PrimaryKey
     val id : Int,
     val title: String,
+    val summery: String,
     val imgUrl: String,
     val url: String,
     val publishedAt: String,
