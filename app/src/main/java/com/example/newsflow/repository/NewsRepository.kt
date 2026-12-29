@@ -5,8 +5,8 @@ import com.example.newsflow.data.NewApi
 import com.example.newsflow.data.local.BookmarkDao
 import com.example.newsflow.data.local.BookmarkEntity
 import kotlinx.coroutines.flow.Flow
-
-class NewsRepository(
+import javax.inject.Inject
+class NewsRepository @Inject constructor(
     private val api : NewApi,
     private val dao : BookmarkDao
 ) {   //fetch Article from internet and convert it to ui model
